@@ -1,4 +1,3 @@
-#include <cmath>
 #include <iostream>
 #include <string>
 #include "hexadecimal_to_decimal.h"
